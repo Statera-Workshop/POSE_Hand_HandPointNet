@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "pp_handpointnet_model.pth",
+      "run": "pp_handpointnet",
+      "sha256": "80f5f42d52cc5976ce9f34ca53c9d50749ca7cd6f39157c75a688e65953c5a25",
+      "mb": 3.1
+    }
+  ]
+}
