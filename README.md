@@ -8,7 +8,7 @@ Part of the Physical AI Spider Grid (PAI-SG) of the Statera Working Group. **S l
 
 | item | function (Taxonomy) | learning paradigm | evidence_level | S verdict (seed 777) | value (seed 777) | seeds passed |
 |---|---|---|---|---|---|---|
-| HandPointNet | `perception.pose_keypoint` | supervised | from_scratch, S budget | pass | 0.979 | 3 / 3 |
+| HandPointNet | `perception.pose_keypoint` | supervised | from_scratch, S budget | pass | 0.979 | 5 / 5 |
 
 ## Method
 
@@ -29,8 +29,10 @@ Value: skill = 1 - MPJPE / MPJPE of the mean pose.
 | 777 | `pp_handpointnet` | 0.979 | 0.000 | 0.300 | 0.190 -> 0.031 | pass |
 | 778 | `pp_handpointnet_s778` | 0.980 | 0.000 | 0.300 | 0.193 -> 0.031 | pass |
 | 779 | `pp_handpointnet_s779` | 0.980 | 0.000 | 0.300 | 0.195 -> 0.031 | pass |
+| 780 | `pp_handpointnet_s780` | 0.980 | 0.000 | 0.300 | 0.194 -> 0.031 | pass |
+| 781 | `pp_handpointnet_s781` | 0.980 | 0.000 | 0.300 | 0.191 -> 0.031 | pass |
 
-All 3 finished seeds: mean 0.980, range 0.979 - 0.980 (failed runs included).
+All 5 finished seeds: mean 0.980, range 0.979 - 0.980 (failed runs included).
 
 ![training loss](curve.png)
 
