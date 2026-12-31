@@ -1,0 +1,31 @@
+{
+  "model": "pp_handpointnet_s783",
+  "group": "POSE",
+  "stage": "S-train",
+  "metric": "MPJPE_skill",
+  "value": 0.9794997271032666,
+  "baseline": 0.0,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.3
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-31 05:52:38",
+  "extra": {
+    "params": 776258,
+    "data": "synthetic",
+    "light_reimplementation": true,
+    "seed": 783,
+    "bs": 64,
+    "simple_reference": 0.0,
+    "train_min": 13.4,
+    "peak_vram_gb": 1.56,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 0.19085502160713078,
+  "last10_loss": 0.031021053524067005,
+  "steps": 12000,
+  "gpu_h": 0.224,
+  "end": "2026-12-31 06:06:04"
+}
